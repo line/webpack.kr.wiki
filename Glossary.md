@@ -36,7 +36,7 @@
 |channel|채널|
 |chapter|챕터|
 |chunk group|청크 그룹|
-|chunks|덩어리|
+|chunks|청크|
 |chunk|청크|
 |click|클릭|
 |client|클라이언트|
